@@ -1,0 +1,5 @@
+// ignore __pycache__/
+__pycache__/
+
+// ignore picture folder
+picture/
