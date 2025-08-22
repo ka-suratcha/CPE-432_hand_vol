@@ -17,8 +17,14 @@ I decided to build **comprehensive learning experience** because it combines web
 
 ---
 
-## 📊 Results & Examples
+## 🧩 Flowchart
+<img width="2777" height="1262" alt="FC_CPE-432_hand_vol" src="https://github.com/user-attachments/assets/111d0d03-457c-4de8-bb49-763ff7d2c727" />
 
+---
+
+## 📊 Results & Examples
+<img width="921" height="598" alt="high_vol" src="https://github.com/user-attachments/assets/0d604ed0-80ff-4a6c-8d69-ae5b57d14569" />
+<img width="808" height="576" alt="low_vol" src="https://github.com/user-attachments/assets/4534990b-9e3e-412f-b4ea-3551bd39d1b0" />
 
 ---
 
@@ -30,5 +36,6 @@ I decided to build **comprehensive learning experience** because it combines web
 - 🌙 Improve robustness with preprocessing (e.g., gamma correction, CLAHE).  
 - ✌️ Extend gesture set (mute, pause/play, volume step).  
 - 🧮 Try non-linear mappings for finer low-volume control.  
+
 
 
